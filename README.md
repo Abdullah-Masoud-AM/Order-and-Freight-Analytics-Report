@@ -22,4 +22,4 @@ This project analyzes global order volume, customer distribution, shipping reven
 
 ## Repository Contents
 * `Analysis file.xlsx` — Excel workbook containing with six Pivot Tables and report visuals
-* `dashboard.pbix` — Power BI report file 
+* `dashboard.pbix` — Power BI dashboard
